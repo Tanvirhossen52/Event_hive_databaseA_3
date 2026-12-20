@@ -5,7 +5,7 @@ Relational database design, SQL reporting queries, and viva notes for **EventHiv
 ---
 
 ## Entity Relationship Diagram (ERD)
-
+link https://drawsql.app/teams/tanvir-evan/diagrams/evenhive
 ![EventHive ERD](./erd.png)
 
 ### Tables, Keys & Rules
