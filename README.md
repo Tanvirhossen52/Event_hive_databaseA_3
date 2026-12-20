@@ -26,6 +26,11 @@ link https://drawsql.app/teams/tanvir-evan/diagrams/evenhive
 * **User makes bookings (`1:N` / `N:1`):** A user can make zero or more bookings (`users.id` to `bookings.attendee_id`); each booking belongs to one user.
 * **Event receives bookings (`1:N` / `N:1`):** An event can receive zero or more bookings (`events.id` to `bookings.event_id`); each booking is for one event.
 * **Attendance (`M:N` via `bookings`):** Users attend many events and events have many attendees through `bookings`, separate from the organizer relationship.
+### vivo vedio link
+1.https://drive.google.com/file/d/1VAG-Si-LhREMsSLj36FJPJvbHHRJFfxe/view?usp=drivesdk
+2.https://drive.google.com/file/d/1zeuc3DS2FAg7AYgnUP3R3gMqrcRVDOIe/view?usp=drivesdk
+3.https://drive.google.com/file/d/1SKu8twLzJrV0wKjZKRiYIJoZQj_hUC5P/view?usp=drivesdk
+4.https://drive.google.com/file/d/1MoJ0eNFULUj9D-VJfvoSLAP3W0tZVCS3/view?usp=drivesdk
 
 ---
 
